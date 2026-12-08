@@ -3,8 +3,8 @@
 @import '@fontsource/playfair-display/600.css';
 
 :root {
-  --color-bg: #d6dfee;
-  --color-fade: #6480d0;
+  --color-bg: #dce2f6;
+  --color-fade: #5a78d4;
   --color-ink: #0f0f0d;
   --color-black: #000;
   --color-light: #e5e1df;
@@ -225,7 +225,7 @@ a:focus-visible {
   position: absolute;
   z-index: 2;
   inset: 0;
-  background: linear-gradient(to bottom, rgb(208 219 237 / 0) 63.942%, var(--color-fade));
+  background: linear-gradient(to bottom, rgb(220 226 246 / 0) 56%, var(--color-fade));
   pointer-events: none;
 }
 
@@ -362,7 +362,7 @@ a:focus-visible {
   .hero__fade {
     top: auto;
     height: 36%;
-    background: linear-gradient(to bottom, rgb(208 219 237 / 0), var(--color-fade));
+    background: linear-gradient(to bottom, rgb(220 226 246 / 0), var(--color-fade));
   }
 
   .tagline {
